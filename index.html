@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PT BAROKAH ALUMUNIUM - Spesialis Aluminium Terpercaya</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <!-- AOS (Animate On Scroll) -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Meta Tags -->
+    <meta name="description" content="PT BAROKAH ALUMUNIUM - Spesialis aluminium terpercaya dengan pengalaman lebih dari 15 tahun dalam industri aluminium Indonesia.">
+    <meta name="keywords" content="aluminium, konstruksi, fabrikasi, kusen, pintu aluminium, jendela aluminium, kanopi, railing">
+    <meta name="author" content="PT BAROKAH ALUMUNIUM">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader">
+            <div class="aluminium-bar">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+            <div class="loader-text">
+                <span class="letter">B</span>
+                <span class="letter">A</span>
+                <span class="letter">R</span>
+                <span class="letter">O</span>
+                <span class="letter">K</span>
+                <span class="letter">A</span>
+                <span class="letter">H</span>
+                <span class="letter space"></span>
+                <span class="letter">A</span>
+                <span class="letter">L</span>
+                <span class="letter">U</span>
+                <span class="letter">M</span>
+                <span class="letter">U</span>
+                <span class="letter">N</span>
+                <span class="letter">I</span>
+                <span class="letter">U</span>
+                <span class="letter">M</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Particles Background -->
+    <div class="particles-container" id="particles"></div>
+
+    <!-- Header Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <div class="logo-container">
+                    <div class="logo-icon">
+                        <i class="fas fa-industry"></i>
+                        <div class="logo-glow"></div>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-main">BAROKAH</span>
+                        <span class="logo-sub">ALUMUNIUM</span>
+                        <small class="logo-tagline">Since 2010</small>
+                    </div>
+                </div>
+            </a>
+            
+            <!-- Mobile Toggle Button with Animation -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                <span class="navbar-toggler-icon"></span>
+                <div class="nav-animation">
+                    <div class="line line1"></div>
+                    <div class="line line2"></div>
+                    <div class="line line3"></div>
+                </div>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">
+                            <i class="fas fa-home me-1"></i>
+                            <span>Home</span>
+                            <div class="nav-hover-effect"></div>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">
+                            <i class="fas fa-info-circle me-1"></i>
+                            <span>Tentang</span>
+                            <div class="nav-hover-effect"></div>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#products">
+                            <i class="fas fa-box me-1"></i>
+                            <span>Produk</span>
+                            <div class="nav-hover-effect"></div>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">
+                            <i class="fas fa-cogs me-1"></i>
+                            <span>Layanan</span>
+                            <div class="nav-hover-effect"></div>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">
+                            <i class="fas fa-project-diagram me-1"></i>
+                            <span>Proyek</span>
+                            <div class="nav-hover-effect"></div>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">
+                            <i class="fas fa-envelope me-1"></i>
+                            <span>Kontak</span>
+                            <div class="nav-hover-effect"></div>
+                        </a>
+                    </li>
+                </ul>
+                
+                <div class="d-flex align-items-center ms-lg-4 mt-3 mt-lg-0">
+                    <button class="btn btn-primary btn-pulse" id="getQuoteBtn" data-bs-toggle="modal" data-bs-target="#quoteModal">
+                        <i class="fas fa-comment-dollar me-2"></i>Request Quote
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Progress Indicator -->
+        <div class="nav-progress" id="navProgress"></div>
+        
+        <!-- Floating Notification -->
+        <div class="floating-notification">
+            <i class="fas fa-phone-alt me-2"></i>
+            <span>Hotline: (021) 1234-5678</span>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Animated Background -->
+    <section id="home" class="hero-section">
+        <!-- Animated Background Elements -->
+        <div class="hero-bg-animation">
+            <div class="shape shape1"></div>
+            <div class="shape shape2"></div>
+            <div class="shape shape3"></div>
+            <div class="shape shape4"></div>
+            <div class="shape shape5"></div>
+        </div>
+        
+        <!-- Animated Aluminum Bars -->
+        <div class="aluminium-bars">
+            <div class="bar bar1"></div>
+            <div class="bar bar2"></div>
+            <div class="bar bar3"></div>
+            <div class="bar bar4"></div>
+            <div class="bar bar5"></div>
+        </div>
+        
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="hero-content">
+                        <!-- Animated Badge -->
+                        <div class="animated-badge mb-4">
+                            <div class="badge-glow"></div>
+                            <span class="badge-text">
+                                <i class="fas fa-medal me-2"></i>Terpercaya Sejak 2010
+                            </span>
+                        </div>
+                        
+                        <h1 class="display-3 fw-bold mb-4 hero-title">
+                            Spesialis 
+                            <span class="text-gradient">Aluminium</span>
+                            Terbaik di Indonesia
+                        </h1>
+                        
+                        <p class="lead mb-4 hero-subtitle">
+                            PT BAROKAH ALUMUNIUM menyediakan solusi aluminium lengkap untuk konstruksi, industri, dan kebutuhan komersial dengan kualitas terbaik dan harga kompetitif.
+                        </p>
+                        
+                        <div class="hero-buttons">
+                            <a href="#products" class="btn btn-primary btn-lg px-4 py-3 me-3 btn-hover-effect">
+                                <i class="fas fa-box-open me-2"></i>
+                                Lihat Produk
+                            </a>
+                            <a href="#contact" class="btn btn-outline-light btn-lg px-4 py-3 btn-hover-effect">
+                                <i class="fas fa-phone-alt me-2"></i>
+                                Hubungi Kami
+                            </a>
+                        </div>
+                        
+                        <!-- Floating Stats -->
+                        <div class="floating-stats mt-5">
+                            <div class="row g-4">
+                                <div class="col-4 col-md-4">
+                                    <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+                                        <div class="stat-icon">
+                                            <i class="fas fa-calendar-alt"></i>
+                                        </div>
+                                        <div class="stat-number" data-count="15">0</div>
+                                        <div class="stat-label">Tahun Pengalaman</div>
+                                    </div>
+                                </div>
+                                <div class="col-4 col-md-4">
+                                    <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+                                        <div class="stat-icon">
+                                            <i class="fas fa-project-diagram"></i>
+                                        </div>
+                                        <div class="stat-number" data-count="500">0</div>
+                                        <div class="stat-label">Proyek Selesai</div>
+                                    </div>
+                                </div>
+                                <div class="col-4 col-md-4">
+                                    <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+                                        <div class="stat-icon">
+                                            <i class="fas fa-users"></i>
+                                        </div>
+                                        <div class="stat-number" data-count="1000">0</div>
+                                        <div class="stat-label">Klien Puas</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-left" data-aos-duration="1000">
+                    <div class="hero-visual">
+                        <!-- Animated 3D Cube -->
+                        <div class="animated-cube">
+                            <div class="cube">
+                                <div class="face front">
+                                    <i class="fas fa-door-open"></i>
+                                </div>
+                                <div class="face back">
+                                    <i class="fas fa-window-maximize"></i>
+                                </div>
+                                <div class="face right">
+                                    <i class="fas fa-building"></i>
+                                </div>
+                                <div class="face left">
+                                    <i class="fas fa-industry"></i>
+                                </div>
+                                <div class="face top">
+                                    <i class="fas fa-shield-alt"></i>
+                                </div>
+                                <div class="face bottom">
+                                    <i class="fas fa-award"></i>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Floating Elements -->
+                        <div class="floating-element floating-1">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="floating-element floating-2">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <div class="floating-element floating-3">
+                            <i class="fas fa-gem"></i>
+                        </div>
+                        
+                        <!-- Rotating Gear -->
+                        <div class="rotating-gear gear1">
+                            <i class="fas fa-cog"></i>
+                        </div>
+                        <div class="rotating-gear gear2">
+                            <i class="fas fa-cog"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <div class="arrow">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+        
+        <!-- Whatsapp Float Button -->
+        <a href="https://wa.me/6288905013000" class="whatsapp-float" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <div class="section-header" data-aos="fade-up">
+                        <h2 class="section-title">Tentang Perusahaan</h2>
+                        <div class="section-divider">
+                            <div class="line"></div>
+                            <div class="diamond"></div>
+                            <div class="line"></div>
+                        </div>
+                        <p class="section-subtitle">Mengenal lebih dekat PT BAROKAH ALUMUNIUM</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="about-visual">
+                        <div class="image-container">
+                            <img src="c:\Users\DEO\Downloads\Image judul 1.jpeg" 
+                                 alt="PT BAROKAH ALUMUNIUM" class="img-fluid rounded main-image">
+                            <div class="floating-card card1">
+                                <div class="card-icon">
+                                    <i class="fas fa-award"></i>
+                                </div>
+                                <div class="card-content">
+                                    <h5>Bersertifikat</h5>
+                                    <p>ISO 9001:2015</p>
+                                </div>
+                            </div>
+                            <div class="floating-card card2">
+                                <div class="card-icon">
+                                    <i class="fas fa-shield-alt"></i>
+                                </div>
+                                <div class="card-content">
+                                    <h5>Garansi 15 Tahun</h5>
+                                    <p>Kualitas Terjamin</p>
+                                </div>
+                            </div>
+                            <div class="experience-badge">
+                                <div class="badge-content">
+                                    <span class="years">15+</span>
+                                    <span class="label">Tahun</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="about-content">
+                        <h3 class="fw-bold mb-4">Komitmen Kami untuk Kualitas Terbaik</h3>
+                        
+                        <p class="mb-4">
+                            PT BAROKAH ALUMUNIUM didirikan pada tahun 2010 dengan visi untuk menjadi penyedia solusi aluminium terdepan di Indonesia. 
+                            Dengan pengalaman lebih dari 15 tahun, kami telah menyelesaikan ratusan proyek dari skala rumahan hingga industri besar.
+                        </p>
+                        
+                        <!-- Animated Progress Bars -->
+                        <div class="progress-section mb-4">
+                            <div class="progress-item">
+                                <div class="progress-label">
+                                    <span>Kualitas Material</span>
+                                    <span class="progress-value" data-value="98">0%</span>
+                                </div>
+                                <div class="progress">
+                                    <div class="progress-bar progress-bar-animated" data-width="98"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="progress-item">
+                                <div class="progress-label">
+                                    <span>Ketepatan Waktu</span>
+                                    <span class="progress-value" data-value="95">0%</span>
+                                </div>
+                                <div class="progress">
+                                    <div class="progress-bar progress-bar-animated" data-width="95"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="progress-item">
+                                <div class="progress-label">
+                                    <span>Kepuasan Klien</span>
+                                    <span class="progress-value" data-value="96">0%</span>
+                                </div>
+                                <div class="progress">
+                                    <div class="progress-bar progress-bar-animated" data-width="96"></div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Values Grid -->
+                        <div class="values-grid">
+                            <div class="value-item">
+                                <div class="value-icon">
+                                    <i class="fas fa-gem"></i>
+                                </div>
+                                <h5>Kualitas</h5>
+                                <p>Material premium berkualitas</p>
+                            </div>
+                            <div class="value-item">
+                                <div class="value-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <h5>Tepat Waktu</h5>
+                                <p>Pengerjaan sesuai jadwal</p>
+                            </div>
+                            <div class="value-item">
+                                <div class="value-icon">
+                                    <i class="fas fa-handshake"></i>
+                                </div>
+                                <h5>Terpercaya</h5>
+                                <p>Komitmen dan integritas</p>
+                            </div>
+                            <div class="value-item">
+                                <div class="value-icon">
+                                    <i class="fas fa-headset"></i>
+                                </div>
+                                <h5>Layanan</h5>
+                                <p>Dukungan 24/7</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Certificate Badges -->
+                        <div class="certificates mt-4">
+                            <span class="cert-badge">
+                                <i class="fas fa-check-circle me-1"></i>SNI Certified
+                            </span>
+                            <span class="cert-badge">
+                                <i class="fas fa-check-circle me-1"></i>ISO 9001
+                            </span>
+                            <span class="cert-badge">
+                                <i class="fas fa-check-circle me-1"></i>Halal Certified
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="section-padding bg-light">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <div class="section-header" data-aos="fade-up">
+                        <h2 class="section-title">Produk Unggulan</h2>
+                        <div class="section-divider">
+                            <div class="line"></div>
+                            <div class="diamond"></div>
+                            <div class="line"></div>
+                        </div>
+                        <p class="section-subtitle">Koleksi produk aluminium berkualitas terbaik</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row g-4" id="productsContainer">
+                <!-- Products will be loaded by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-padding">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <div class="section-header" data-aos="fade-up">
+                        <h2 class="section-title">Layanan Kami</h2>
+                        <div class="section-divider">
+                            <div class="line"></div>
+                            <div class="diamond"></div>
+                            <div class="line"></div>
+                        </div>
+                        <p class="section-subtitle">Solusi lengkap untuk semua kebutuhan aluminium Anda</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row g-4" id="servicesContainer">
+                <!-- Services will be loaded by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section-padding bg-light">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <div class="section-header" data-aos="fade-up">
+                        <h2 class="section-title">Proyek Kami</h2>
+                        <div class="section-divider">
+                            <div class="line"></div>
+                            <div class="diamond"></div>
+                            <div class="line"></div>
+                        </div>
+                        <p class="section-subtitle">Beberapa proyek yang telah kami selesaikan</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Project Filters -->
+            <div class="project-filters mb-5" data-aos="fade-up">
+                <div class="d-flex flex-wrap justify-content-center gap-2">
+                    <button class="filter-btn active" data-filter="all">Semua</button>
+                    <button class="filter-btn" data-filter="residential">Residensial</button>
+                    <button class="filter-btn" data-filter="commercial">Komersial</button>
+                    <button class="filter-btn" data-filter="industrial">Industri</button>
+                    <button class="filter-btn" data-filter="government">Pemerintah</button>
+                </div>
+            </div>
+            
+            <div class="row g-4" id="projectsContainer">
+                <!-- Projects will be loaded by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <div class="section-header" data-aos="fade-up">
+                        <h2 class="section-title">Hubungi Kami</h2>
+                        <div class="section-divider">
+                            <div class="line"></div>
+                            <div class="diamond"></div>
+                            <div class="line"></div>
+                        </div>
+                        <p class="section-subtitle">Kami siap membantu kebutuhan aluminium Anda</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row g-5">
+                <div class="col-lg-4" data-aos="fade-right">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4>Alamat Kantor</h4>
+                                <p>Jl. Perjuangan Kp Teluk Buyung No. 04<br>
+                                Kel. Marga Mulya Kec. Bekasi Utara<br>
+                                Kota Bekasi 17142</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div>
+                                <h4>Telepon</h4>
+                                <p>(021) 1234-5678<br>
+                                0889-0501-3000 (WhatsApp)</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@barokah-aluminium.co.id<br>
+                                sales@barokah-aluminium.co.id</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div>
+                                <h4>Jam Operasional</h4>
+                                <p>Senin - Jumat: 08.00 - 17.00 WIB<br>
+                                Sabtu: 08.00 - 17.00 WIB</p>
+                            </div>
+                        </div>
+                        
+                        <div class="social-links mt-4">
+                            <h4>Ikuti Kami</h4>
+                            <div class="social-icons">
+                                <a href="#" class="social-icon facebook">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="#" class="social-icon instagram">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="#" class="social-icon youtube">
+                                    <i class="fab fa-youtube"></i>
+                                </a>
+                                <a href="#" class="social-icon linkedin">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-8" data-aos="fade-left">
+                    <div class="contact-form-wrapper">
+                        <form id="contactForm">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="name" class="form-label">Nama Lengkap *</label>
+                                    <input type="text" class="form-control" id="name" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="company" class="form-label">Perusahaan</label>
+                                    <input type="text" class="form-control" id="company">
+                                </div>
+                            </div>
+                            
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="email" class="form-label">Email *</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="phone" class="form-label">Telepon *</label>
+                                    <input type="tel" class="form-control" id="phone" required>
+                                </div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="service" class="form-label">Jenis Layanan</label>
+                                <select class="form-select" id="service">
+                                    <option value="">Pilih layanan...</option>
+                                    <option value="konsultasi">Konsultasi Teknis</option>
+                                    <option value="pemasangan">Pemasangan Aluminium</option>
+                                    <option value="fabrikasi">Fabrikasi Custom</option>
+                                    <option value="maintenance">Maintenance & Perawatan</option>
+                                    <option value="lainnya">Lainnya</option>
+                                </select>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Pesan *</label>
+                                <textarea class="form-control" id="message" rows="5" required></textarea>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="newsletter">
+                                    <label class="form-check-label" for="newsletter">
+                                        Saya ingin menerima newsletter dan informasi terbaru
+                                    </label>
+                                </div>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-lg w-100">
+                                <i class="fas fa-paper-plane me-2"></i>Kirim Pesan
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <div class="footer-brand mb-4">
+                        <div class="logo-container">
+                            <div class="logo-icon">
+                                <i class="fas fa-industry"></i>
+                            </div>
+                            <div class="logo-text">
+                                <span class="logo-main"> PT BAROKAH</span>
+                                <span class="logo-sub">ALUMUNIUM</span>
+                                <small class="logo-tagline">Since 2010</small>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="mb-0">Spesialis aluminium terpercaya dengan pengalaman lebih dari 15 tahun dalam menyediakan solusi terbaik untuk industri dan konstruksi.</p>
+                </div>
+                
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h5 class="fw-bold mb-4">Link Cepat</h5>
+                    <div class="row">
+                        <div class="col-6">
+                            <ul class="list-unstyled">
+                                <li class="mb-2"><a href="#home" class="text-white-50 text-decoration-none">Home</a></li>
+                                <li class="mb-2"><a href="#about" class="text-white-50 text-decoration-none">Tentang</a></li>
+                                <li class="mb-2"><a href="#products" class="text-white-50 text-decoration-none">Produk</a></li>
+                                <li class="mb-2"><a href="#services" class="text-white-50 text-decoration-none">Layanan</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-6">
+                            <ul class="list-unstyled">
+                                <li class="mb-2"><a href="#projects" class="text-white-50 text-decoration-none">Proyek</a></li>
+                                <li class="mb-2"><a href="#contact" class="text-white-50 text-decoration-none">Kontak</a></li>
+                                <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Galeri</a></li>
+                                <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Blog</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-4">Newsletter</h5>
+                    <p class="mb-3">Berlangganan newsletter untuk info terbaru produk dan promo.</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Email Anda" required>
+                            <button class="btn btn-primary" type="submit">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </form>
+                    <div class="mt-4">
+                        <h6 class="fw-bold mb-3">Terhubung dengan Kami</h6>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon-small facebook">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="social-icon-small instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="social-icon-small youtube">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                            <a href="#" class="social-icon-small whatsapp">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <hr class="my-5 bg-white-50">
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2025 PT BAROKAH ALUMUNIUM. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0">Made with <i class="fas fa-heart text-danger"></i> for aluminium industry</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="btn btn-primary rounded-circle">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Quote Modal -->
+    <div class="modal fade" id="quoteModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Request Quote</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="quoteForm">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Jenis Produk/Layanan</label>
+                                <select class="form-select" required>
+                                    <option value="">Pilih...</option>
+                                    <option value="kaca">Pintu & Jendela Aluminium</option>
+                                    <option value="kusen">Kusen Aluminium</option>
+                                    <option value="kanopi">Kanopi & Atap</option>
+                                    <option value="partisi">Partisi & Railing</option>
+                                    <option value="custom">Fabrikasi Custom</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Budget Range</label>
+                                <select class="form-select" required>
+                                    <option value="">Pilih...</option>
+                                    <option value="low">Rp 1 - 10 juta</option>
+                                    <option value="medium">Rp 10 - 50 juta</option>
+                                    <option value="high">Rp 50 - 100 juta</option>
+                                    <option value="vhigh">> Rp 100 juta</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Nama Lengkap</label>
+                                <input type="text" class="form-control" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Email</label>
+                                <input type="email" class="form-control" required>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Detail Permintaan</label>
+                            <textarea class="form-control" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Kirim Permintaan Quote</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="notificationToast" class="toast" role="alert">
+            <div class="toast-header">
+                <strong class="me-auto" id="toastTitle">Notifikasi</strong>
+                <button type="button" class="btn-close" data-bs-dismiss="toast"></button>
+            </div>
+            <div class="toast-body" id="toastMessage"></div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS (Animate On Scroll) -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
